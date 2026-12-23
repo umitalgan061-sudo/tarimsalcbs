@@ -1,0 +1,20 @@
+Static validation result (2026-12-23)
+
+EN index.html: PASS
+TR index.html: PASS
+- Esri Leaflet 3.0.19: one reference per page
+- maptiler-integration.js: one reference per page
+- Leaflet attribution control: enabled and not hidden
+- Esri cached basemaps: L.esri.tiledMapLayer usage
+- English esri_sat menu option has a matching BASEMAPS layer
+- HGM layer: Genel_Ortofoto
+- Duplicate DOM IDs: 0
+- Duplicate external script refs: 0
+- Missing local src/href assets: 0
+- Inline JS syntax: PASS
+- Local JS syntax: PASS
+- CSS parse errors: 0
+- EN/TR DOM ID sets: identical
+- EN/TR external script refs: identical
+
+Not performed: live browser/network/IIS runtime tests.
